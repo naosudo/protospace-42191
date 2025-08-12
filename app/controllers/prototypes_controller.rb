@@ -20,6 +20,7 @@ class PrototypesController < ApplicationController
     end
   end
 
+  
   def show
     @comment = Comment.new
     @comments = @prototype.comments
